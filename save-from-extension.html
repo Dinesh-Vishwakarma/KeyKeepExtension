@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save to KeyKeep</title>
+    <link rel="stylesheet" href="css/style.css"> <!-- Assuming a main style.css exists -->
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f7f6;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        /* Basic modal styles, assuming they might not be in style.css */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.5);
+        }
+        .modal.show {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background-color: #fefefe;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+            max-width: 400px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="mainContainer">
+    <h1>Save to KeyKeep</h1>
+    <p>Preparing to save a new password to your vault.</p>
+</div>
+
+<!-- Modal for password prompt -->
+<div id="modalOverlay" class="modal">
+    <div id="passwordModal" class="modal-content">
+        <!-- Content will be injected by JavaScript -->
+    </div>
+</div>
+
+<div id="toastContainer"></div>
+
+<script src="js/save-from-extension.js"></script>
+
+</body>
+</html>
